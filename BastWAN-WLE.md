@@ -1,6 +1,6 @@
-# How does the Bast WAN WLE work?
+# What is Bast WAN WLE?
 
-BastWAN-WLE is all the best in the world format Feather and LoRa with a RAK3172 core ARM M4, 32 bits of power!, Feather pin to pin compatible with a micro USB port.
+BastWAN-WLE is all the best in the world format Feather and LoRa with a RAK3172 core ARM M4, 32 bits of power! Feather pin to pin compatible with a micro USB port.
 
 ## Characteristics
 - Based on STM32WLE5CC55
@@ -28,3 +28,5 @@ BastWAN-WLE is all the best in the world format Feather and LoRa with a RAK3172 
 - 4 mounting holes
 - Reset button
 - Support Arduino Core, Easy to use AT Command Set via UART interface
+# Schematics
+https://github.com/ElectronicCats/BastWAN-WLE/tree/main/hardware
