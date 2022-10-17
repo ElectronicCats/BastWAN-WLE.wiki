@@ -13,7 +13,7 @@ After installing Arduino IDE you will see the next window.
 
 ## Install RAK Core using Boards Manager
 
-After you have the Arduino IDE, you will have to install RAK 3172's core , 
+After you have the Arduino IDE, you will have to install RAK 3172's core, 
 don't worry it is nothing to write home about, here is a quick guide on how to install them:
 
 To add board support for our products, start Arduino IDE and open the Preferences window (**File** > **Preferences**).
@@ -38,13 +38,13 @@ Now copy and paste the following URL into the 'Additional Boards Manager URLs' i
 
 ![duino5](https://user-images.githubusercontent.com/107638696/196270168-bc32f3e6-2c5d-4c19-a300-259539f6d57a.png)
 
-This board is recognized as a WisDuo RAK3172 Evaluatuation Board.
+This board is recognized as a WisDuo RAK3172 Evaluation Board.
 
 ![duino7](https://user-images.githubusercontent.com/107638696/196271399-e7ad7661-d3d0-4457-ac81-6f974238dd93.png)
 
 ## Install RAK WisBlock RUI library
 
-Once you installed the RAKwireless RUI STM32 Borads core you will have directly the examples without the need of installing it from the Libraries manager.
+Once you installed the RAKwireless RUI STM32 Boards core you will have directly the examples without the need of installing them from the Libraries manager.
 
 You can find the examples in **File>Examples> RAK WisBlock RUI examples**
 
