@@ -5,6 +5,6 @@
 
 ***
 
-<a href="https://electroniccats.com/store/bastwan/">
+<a href="https://electroniccats.com/store/bast-wle/">
   <img src="https://electroniccats.com/wp-content/uploads/badge_store.png" width="200" height="104" />
 </a>
