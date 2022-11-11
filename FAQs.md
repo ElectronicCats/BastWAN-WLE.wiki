@@ -1,0 +1,2 @@
+# My board has a "DevEUI" printed on the chip's sticker.
+Each board has a different and unique DevEUI printed on a sticker that is on top of RAK's chip, this is assigned by the manufactured (RAK). This number is necessary to identify the device that is joining into LoRaWAN applications, however, you can generate a new one and use it in your code to join the application. We recommend you use the one printed on the sticker.
