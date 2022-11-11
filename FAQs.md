@@ -4,3 +4,7 @@ Each board has a different and unique DevEUI printed on a sticker that is on top
 # When I upload a code to my board several warnings appear in the console.
 
 This is normal behavior since the computer is communicating to the RAK's chip, once the communication is done you must see a message showing that the code has been uploaded successfully.
+
+# The information received in the LoRaWAN application only shows random characters.
+
+This core and library use CayenneLPP for uplink payload format, so modify your application to decrypt the information using CayenneLPP and you should be watching the correct information.
