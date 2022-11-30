@@ -1,4 +1,3 @@
-# FAQs
 **Do you have problems or doubts? Check this article to see if your question is listed here!**
 
 ## What does WLE stans for? 😕 
