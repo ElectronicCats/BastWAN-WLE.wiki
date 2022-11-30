@@ -1,6 +1,6 @@
 **Do you have problems or doubts? Check this article to see if your question is listed here!**
 
-## What does WLE stans for? 😕 
+## What does WLE stands for? 😕 
 We gave the name BastWAN-WLE because the microcontroller on the boards is based on STM32WLE5CCU6, you can see that has a WLE on the name, which also is to differentiate the board from the BastWAN.
 
 ## My board has a "DevEUI" printed on the chip's sticker, I have to use this one? 🔑 
