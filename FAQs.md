@@ -10,7 +10,12 @@ Each board has a different and unique DevEUI printed on a sticker that is on top
 This is normal behavior since the computer is communicating to the RAK's chip, once the communication is done you must see a message showing that the code has been uploaded successfully.
 
 ## The information received in the LoRaWAN application only shows random characters. 💱 
-This core and library use CayenneLPP for uplink payload format, so modify your application to decrypt the information using CayenneLPP and you should be watching the correct information.
+LoRaWAN communication needs a PayLoad to decode the received data. That is the reason you only see random characters in the received data.
+
+## I need to add a battery, What type of battery I can plug in my BastWAN-WLE? 🔋
+
+BastWAB-WLE has a battery charger that provides 4.2v to charge a battery and a regulator that manages the battery voltage output to 3.3v which is the operating voltage for the BastWAN-WLE, supporting Li-Ion and Li-Po batteries. So a LiPo or LiIon 3.7v battery is what you need.
+
 
 ## My question is not here! 😶‍🌫️
-You can always contact our Support Team by sending us a request on our [Contact Us](https://electroniccats.com/contact/) page
+You can always contact our Support Team by sending us a request on our [Contact Us](https://electroniccats.com/contact/) page.
